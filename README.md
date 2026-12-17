@@ -6,7 +6,7 @@ A small, responsive arcade car game built with HTML, CSS, and JavaScript. No bui
 
 After publishing this repository with GitHub Pages, replace `YOUR-USERNAME` below with your GitHub username:
 
-[Play Neon Run](https://sureshchowduru.github.io/neon-run-game/)
+[Play Neon Run](https://sureshchowduru.github.io/Online-Game/)
 
 ## Play locally
 
